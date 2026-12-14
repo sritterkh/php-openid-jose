@@ -14,3 +14,5 @@ All notable changes to `authwerk/jose` are documented in this file. The format f
 - `JwsSigner`, `JwsVerifier`, `JweEncrypter`, `JweDecrypter`, `KeyGenerator` and `JoseProvider` contracts with
   policy-enforcing base classes.
 - Strict compact serialization helpers `CompactJws`, `CompactJwe`, `TokenFormat`, `Base64Url` and `Json`.
+- `PemImporter` for PEM-encoded RSA, EC and Ed25519/X25519 keys, X.509 certificates and key + certificate bundles
+  (with `x5c`, `x5t` and `x5t#S256`).

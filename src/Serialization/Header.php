@@ -13,7 +13,7 @@ use Authwerk\Jose\Exception\UnsupportedCriticalHeaderException;
 final class Header
 {
     /** Parameters that must be strings if present. */
-    private const STRING_PARAMETERS = ['alg', 'enc', 'kid', 'typ', 'cty', 'jku', 'x5u', 'zip'];
+    private const STRING_PARAMETERS = ['alg', 'enc', 'kid', 'typ', 'cty', 'jku', 'x5u', 'x5t', 'x5t#S256', 'zip'];
 
     private function __construct() {}
 

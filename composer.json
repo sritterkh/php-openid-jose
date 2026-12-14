@@ -35,7 +35,8 @@
         "phpunit/phpunit": "^11.5 || ^12.5 || ^13.5"
     },
     "suggest": {
-        "authwerk/jose-web-token": "Default JOSE backend based on web-token/jwt-library."
+        "authwerk/jose-web-token": "Default JOSE backend based on web-token/jwt-library.",
+        "ext-openssl": "Required to import PEM-encoded keys and certificates (PemImporter)."
     },
     "minimum-stability": "stable",
     "autoload": {
