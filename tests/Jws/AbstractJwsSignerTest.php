@@ -26,8 +26,8 @@ final class AbstractJwsSignerTest extends TestCase
     {
         $key = Jwk::fromArray(TestKeys::RFC7515_HS256);
 
-        $token = (new HmacJwsSigner())->sign('{"sub":"alice"}', $key, SignatureAlgorithm::HS512, ['typ' => 'JWT']);
-        $verified = (new HmacJwsVerifier())->verify($token, new JwkSet($key), [SignatureAlgorithm::HS512]);
+        $token = new HmacJwsSigner()->sign('{"sub":"alice"}', $key, SignatureAlgorithm::HS512, ['typ' => 'JWT']);
+        $verified = new HmacJwsVerifier()->verify($token, new JwkSet($key), [SignatureAlgorithm::HS512]);
 
         self::assertSame(['alg' => 'HS512', 'typ' => 'JWT'], $verified->header);
         self::assertSame('{"sub":"alice"}', $verified->payload);
@@ -36,7 +36,7 @@ final class AbstractJwsSignerTest extends TestCase
     #[Test]
     public function theAlgorithmHeaderCannotBeOverridden(): void
     {
-        $token = (new HmacJwsSigner())->sign('{}', Jwk::fromArray(TestKeys::RFC7515_HS256), SignatureAlgorithm::HS256, ['alg' => 'none']);
+        $token = new HmacJwsSigner()->sign('{}', Jwk::fromArray(TestKeys::RFC7515_HS256), SignatureAlgorithm::HS256, ['alg' => 'none']);
 
         self::assertSame('HS256', CompactJws::fromString($token)->header['alg']);
     }
@@ -58,7 +58,7 @@ final class AbstractJwsSignerTest extends TestCase
         $this->expectException(InvalidKeyException::class);
         $this->expectExceptionMessage('"RS256"');
 
-        (new HmacJwsSigner())->sign('{}', Jwk::fromArray(TestKeys::RFC7638_RSA), SignatureAlgorithm::RS256);
+        new HmacJwsSigner()->sign('{}', Jwk::fromArray(TestKeys::RFC7638_RSA), SignatureAlgorithm::RS256);
     }
 
     #[Test]
@@ -66,7 +66,7 @@ final class AbstractJwsSignerTest extends TestCase
     {
         $this->expectException(InvalidKeyException::class);
 
-        (new HmacJwsSigner())->sign('{}', Jwk::fromArray(TestKeys::RFC7515_ES256), SignatureAlgorithm::HS256);
+        new HmacJwsSigner()->sign('{}', Jwk::fromArray(TestKeys::RFC7515_ES256), SignatureAlgorithm::HS256);
     }
 
     #[Test]
@@ -74,6 +74,6 @@ final class AbstractJwsSignerTest extends TestCase
     {
         $this->expectException(MalformedTokenException::class);
 
-        (new HmacJwsSigner())->sign('{}', Jwk::fromArray(TestKeys::RFC7515_HS256), SignatureAlgorithm::HS256, ['typ' => 42]);
+        new HmacJwsSigner()->sign('{}', Jwk::fromArray(TestKeys::RFC7515_HS256), SignatureAlgorithm::HS256, ['typ' => 42]);
     }
 }

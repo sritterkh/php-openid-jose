@@ -75,13 +75,9 @@ final class PemImporterTest extends TestCase
     }
 
     #[Test]
-    public function itImportsEd25519KeysOnPhp84AndLater(): void
+    public function itImportsEd25519Keys(): void
     {
-        if (!\defined('OPENSSL_KEYTYPE_ED25519')) {
-            self::markTestSkipped('Ed25519 keys in ext-openssl require PHP 8.4.');
-        }
-
-        $key = openssl_pkey_new(['private_key_type' => \constant('OPENSSL_KEYTYPE_ED25519')]);
+        $key = openssl_pkey_new(['private_key_type' => \OPENSSL_KEYTYPE_ED25519]);
         self::assertInstanceOf(OpenSSLAsymmetricKey::class, $key);
         $pem = self::export($key);
 

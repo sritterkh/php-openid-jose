@@ -46,7 +46,7 @@ final class AbstractJweTest extends TestCase
         $encrypter = new DirectAesGcmEncrypter();
         $token = $encrypter->encrypt('secret claims', $this->key, KeyEncryptionAlgorithm::Direct, ContentEncryptionAlgorithm::A256Gcm, ['cty' => 'JWT']);
 
-        $decrypted = (new DirectAesGcmDecrypter())->decrypt($token, new JwkSet($this->key), self::DIR, self::GCM);
+        $decrypted = new DirectAesGcmDecrypter()->decrypt($token, new JwkSet($this->key), self::DIR, self::GCM);
 
         self::assertSame(['alg' => 'dir', 'enc' => 'A256GCM', 'cty' => 'JWT', 'kid' => 'enc-1'], $encrypter->lastHeader);
         self::assertSame('secret claims', $decrypted->plaintext);
@@ -76,7 +76,7 @@ final class AbstractJweTest extends TestCase
         $this->expectException(InvalidKeyException::class);
         $this->expectExceptionMessage('"dir" / "A128GCM"');
 
-        (new DirectAesGcmEncrypter())->encrypt('x', $this->key, KeyEncryptionAlgorithm::Direct, ContentEncryptionAlgorithm::A128Gcm);
+        new DirectAesGcmEncrypter()->encrypt('x', $this->key, KeyEncryptionAlgorithm::Direct, ContentEncryptionAlgorithm::A128Gcm);
     }
 
     #[Test]
@@ -94,7 +94,7 @@ final class AbstractJweTest extends TestCase
         $this->expectException(AlgorithmNotAllowedException::class);
         $this->expectExceptionMessage('"dir" is not allowed. Allowed algorithms: RSA-OAEP-256.');
 
-        (new DirectAesGcmDecrypter())->decrypt($this->encrypt(), new JwkSet($this->key), [KeyEncryptionAlgorithm::RsaOaep256], self::GCM);
+        new DirectAesGcmDecrypter()->decrypt($this->encrypt(), new JwkSet($this->key), [KeyEncryptionAlgorithm::RsaOaep256], self::GCM);
     }
 
     #[Test]
@@ -103,7 +103,7 @@ final class AbstractJweTest extends TestCase
         $this->expectException(AlgorithmNotAllowedException::class);
         $this->expectExceptionMessage('"A256GCM" is not allowed. Allowed algorithms: A128CBC-HS256.');
 
-        (new DirectAesGcmDecrypter())->decrypt($this->encrypt(), new JwkSet($this->key), self::DIR, [ContentEncryptionAlgorithm::A128CbcHs256]);
+        new DirectAesGcmDecrypter()->decrypt($this->encrypt(), new JwkSet($this->key), self::DIR, [ContentEncryptionAlgorithm::A128CbcHs256]);
     }
 
     #[Test]
@@ -112,7 +112,7 @@ final class AbstractJweTest extends TestCase
         $this->expectException(DecryptionFailedException::class);
         $this->expectExceptionMessage('"zip"');
 
-        (new DirectAesGcmDecrypter())->decrypt($this->encrypt(['zip' => 'DEF']), new JwkSet($this->key), self::DIR, self::GCM);
+        new DirectAesGcmDecrypter()->decrypt($this->encrypt(['zip' => 'DEF']), new JwkSet($this->key), self::DIR, self::GCM);
     }
 
     #[Test]
@@ -120,13 +120,13 @@ final class AbstractJweTest extends TestCase
     {
         $this->expectException(UnsupportedCriticalHeaderException::class);
 
-        (new DirectAesGcmDecrypter())->decrypt($this->encrypt(['crit' => ['exp'], 'exp' => 1]), new JwkSet($this->key), self::DIR, self::GCM);
+        new DirectAesGcmDecrypter()->decrypt($this->encrypt(['crit' => ['exp'], 'exp' => 1]), new JwkSet($this->key), self::DIR, self::GCM);
     }
 
     #[Test]
     public function understoodCriticalHeadersAreAccepted(): void
     {
-        $decrypted = (new DirectAesGcmDecrypter())->decrypt($this->encrypt(['crit' => ['exp'], 'exp' => 1]), new JwkSet($this->key), self::DIR, self::GCM, ['exp']);
+        $decrypted = new DirectAesGcmDecrypter()->decrypt($this->encrypt(['crit' => ['exp'], 'exp' => 1]), new JwkSet($this->key), self::DIR, self::GCM, ['exp']);
 
         self::assertSame('secret', $decrypted->plaintext);
     }
@@ -136,7 +136,7 @@ final class AbstractJweTest extends TestCase
     {
         $this->expectException(KeyNotFoundException::class);
 
-        (new DirectAesGcmDecrypter())->decrypt($this->encrypt(), new JwkSet($this->key->withKeyId('other')), self::DIR, self::GCM);
+        new DirectAesGcmDecrypter()->decrypt($this->encrypt(), new JwkSet($this->key->withKeyId('other')), self::DIR, self::GCM);
     }
 
     #[Test]
@@ -145,7 +145,7 @@ final class AbstractJweTest extends TestCase
         $token = DirectAesGcmJwe::encrypt('secret', ['alg' => 'dir', 'enc' => 'A256GCM'], (string) $this->key->decodedMember('k'));
         $wrongKey = Jwk::fromArray(['kty' => 'oct', 'k' => Base64Url::encode(random_bytes(32))]);
 
-        $decrypted = (new DirectAesGcmDecrypter())->decrypt($token, new JwkSet($wrongKey, $this->key), self::DIR, self::GCM);
+        $decrypted = new DirectAesGcmDecrypter()->decrypt($token, new JwkSet($wrongKey, $this->key), self::DIR, self::GCM);
 
         self::assertSame($this->key, $decrypted->key);
     }
@@ -158,7 +158,7 @@ final class AbstractJweTest extends TestCase
         $this->expectException(DecryptionFailedException::class);
         $this->expectExceptionMessage('The JWE could not be decrypted.');
 
-        (new DirectAesGcmDecrypter())->decrypt($this->encrypt(), new JwkSet($wrongKey), self::DIR, self::GCM);
+        new DirectAesGcmDecrypter()->decrypt($this->encrypt(), new JwkSet($wrongKey), self::DIR, self::GCM);
     }
 
     /**
@@ -166,6 +166,6 @@ final class AbstractJweTest extends TestCase
      */
     private function encrypt(array $header = []): string
     {
-        return (new DirectAesGcmEncrypter())->encrypt('secret', $this->key, KeyEncryptionAlgorithm::Direct, ContentEncryptionAlgorithm::A256Gcm, $header);
+        return new DirectAesGcmEncrypter()->encrypt('secret', $this->key, KeyEncryptionAlgorithm::Direct, ContentEncryptionAlgorithm::A256Gcm, $header);
     }
 }

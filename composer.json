@@ -28,11 +28,11 @@
         "security": "https://github.com/authwerk/authwerk/security/policy"
     },
     "require": {
-        "php": ">=8.2",
+        "php": ">=8.4",
         "ext-json": "*"
     },
     "require-dev": {
-        "phpunit/phpunit": "^11.5 || ^12.5 || ^13.5"
+        "phpunit/phpunit": "^12.5 || ^13.5"
     },
     "suggest": {
         "authwerk/jose-web-token": "Default JOSE backend based on web-token/jwt-library.",

@@ -13,8 +13,8 @@ use SensitiveParameter;
  * Converts PEM-encoded keys and X.509 certificates to JWKs (requires ext-openssl).
  *
  * Supported input:
- * - private keys (PKCS#1, PKCS#8, SEC1; optionally encrypted) and public keys for RSA, EC (P-256, P-384, P-521)
- *   and, on PHP 8.4+, Ed25519/X25519
+ * - private keys (PKCS#1, PKCS#8, SEC1; optionally encrypted) and public keys for RSA, EC (P-256, P-384, P-521),
+ *   Ed25519 and X25519
  * - X.509 certificates; the JWK then carries "x5c", "x5t" and "x5t#S256" (RFC 7517, sections 4.7 to 4.9)
  * - bundles of a private key and its certificate chain, e.g. for "private_key_jwt" with Microsoft Entra ID, which
  *   identifies the key by certificate thumbprint. The private key must match the first certificate.

@@ -154,6 +154,6 @@ final class AbstractJwsVerifierTest extends TestCase
      */
     private function sign(array $header): string
     {
-        return (new HmacJwsSigner())->sign('{}', $this->key, SignatureAlgorithm::HS256, $header);
+        return new HmacJwsSigner()->sign('{}', $this->key, SignatureAlgorithm::HS256, $header);
     }
 }
