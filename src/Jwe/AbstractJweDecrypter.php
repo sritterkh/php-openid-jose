@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jwe;
+namespace Sritterkh\Jose\Jwe;
 
-use Authwerk\Jose\Algorithm\ContentEncryptionAlgorithm;
-use Authwerk\Jose\Algorithm\KeyEncryptionAlgorithm;
-use Authwerk\Jose\Exception\AlgorithmNotAllowedException;
-use Authwerk\Jose\Exception\DecryptionFailedException;
-use Authwerk\Jose\Exception\KeyNotFoundException;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jwk\JwkSet;
-use Authwerk\Jose\Jwk\KeySelector;
-use Authwerk\Jose\Serialization\CompactJwe;
-use Authwerk\Jose\Serialization\Header;
+use Sritterkh\Jose\Algorithm\ContentEncryptionAlgorithm;
+use Sritterkh\Jose\Algorithm\KeyEncryptionAlgorithm;
+use Sritterkh\Jose\Exception\AlgorithmNotAllowedException;
+use Sritterkh\Jose\Exception\DecryptionFailedException;
+use Sritterkh\Jose\Exception\KeyNotFoundException;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Jwk\KeySelector;
+use Sritterkh\Jose\Serialization\CompactJwe;
+use Sritterkh\Jose\Serialization\Header;
 
 /**
  * Implements the security policy of {@see JweDecrypter}; backends only provide the decryption primitive.

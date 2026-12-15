@@ -2,28 +2,28 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Jwe;
+namespace Sritterkh\Jose\Tests\Jwe;
 
-use Authwerk\Jose\Algorithm\ContentEncryptionAlgorithm;
-use Authwerk\Jose\Algorithm\KeyEncryptionAlgorithm;
-use Authwerk\Jose\Exception\AlgorithmNotAllowedException;
-use Authwerk\Jose\Exception\DecryptionFailedException;
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Exception\KeyNotFoundException;
-use Authwerk\Jose\Exception\UnsupportedCriticalHeaderException;
-use Authwerk\Jose\Jwe\AbstractJweDecrypter;
-use Authwerk\Jose\Jwe\AbstractJweEncrypter;
-use Authwerk\Jose\Jwe\DecryptedJwe;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jwk\JwkSet;
-use Authwerk\Jose\Serialization\Base64Url;
-use Authwerk\Jose\Tests\Fixtures\DirectAesGcmDecrypter;
-use Authwerk\Jose\Tests\Fixtures\DirectAesGcmEncrypter;
-use Authwerk\Jose\Tests\Fixtures\DirectAesGcmJwe;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\Attributes\TestWith;
 use PHPUnit\Framework\TestCase;
+use Sritterkh\Jose\Algorithm\ContentEncryptionAlgorithm;
+use Sritterkh\Jose\Algorithm\KeyEncryptionAlgorithm;
+use Sritterkh\Jose\Exception\AlgorithmNotAllowedException;
+use Sritterkh\Jose\Exception\DecryptionFailedException;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Exception\KeyNotFoundException;
+use Sritterkh\Jose\Exception\UnsupportedCriticalHeaderException;
+use Sritterkh\Jose\Jwe\AbstractJweDecrypter;
+use Sritterkh\Jose\Jwe\AbstractJweEncrypter;
+use Sritterkh\Jose\Jwe\DecryptedJwe;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Serialization\Base64Url;
+use Sritterkh\Jose\Tests\Fixtures\DirectAesGcmDecrypter;
+use Sritterkh\Jose\Tests\Fixtures\DirectAesGcmEncrypter;
+use Sritterkh\Jose\Tests\Fixtures\DirectAesGcmJwe;
 
 #[CoversClass(AbstractJweEncrypter::class)]
 #[CoversClass(AbstractJweDecrypter::class)]

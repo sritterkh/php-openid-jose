@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Exception;
+namespace Sritterkh\Jose\Exception;
 
 use RuntimeException;
 

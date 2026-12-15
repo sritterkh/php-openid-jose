@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jwk;
+namespace Sritterkh\Jose\Jwk;
 
 use ArrayIterator;
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Serialization\Json;
 use Countable;
 use IteratorAggregate;
 use SensitiveParameter;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Serialization\Json;
 use Traversable;
 
 /**

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jws;
+namespace Sritterkh\Jose\Jws;
 
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Exception\JoseException;
-use Authwerk\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Exception\JoseException;
+use Sritterkh\Jose\Jwk\Jwk;
 
 /**
  * Creates JWS in compact serialization.

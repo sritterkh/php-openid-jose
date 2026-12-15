@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Serialization;
+namespace Sritterkh\Jose\Serialization;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
 
 /**
  * Base64url encoding without padding (RFC 7515, section 2 and appendix C).

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Serialization;
+namespace Sritterkh\Jose\Serialization;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
 
 /**
  * A parsed, NOT decrypted JWE in compact serialization (RFC 7516, section 7.1).

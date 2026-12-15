@@ -1,6 +1,6 @@
 {
-    "name": "authwerk/jose",
-    "description": "Backend-independent JOSE contracts for Authwerk: JWK, JWS and JWE interfaces, algorithm policies and key selection.",
+    "name": "sritterkh/jose",
+    "description": "Backend-independent JOSE contracts for OAuth and OpenID Connect: JWK, JWS and JWE interfaces, algorithm policies and key selection.",
     "license": "MIT",
     "type": "library",
     "keywords": [
@@ -17,15 +17,15 @@
     ],
     "authors": [
         {
-            "name": "Authwerk contributors",
-            "homepage": "https://github.com/authwerk/authwerk/graphs/contributors"
+            "name": "php-oauth-oidc contributors",
+            "homepage": "https://github.com/sritterkh/php-oauth-oidc/graphs/contributors"
         }
     ],
-    "homepage": "https://github.com/authwerk/authwerk",
+    "homepage": "https://github.com/sritterkh/php-oauth-oidc",
     "support": {
-        "issues": "https://github.com/authwerk/authwerk/issues",
-        "source": "https://github.com/authwerk/authwerk",
-        "security": "https://github.com/authwerk/authwerk/security/policy"
+        "issues": "https://github.com/sritterkh/php-oauth-oidc/issues",
+        "source": "https://github.com/sritterkh/php-oauth-oidc",
+        "security": "https://github.com/sritterkh/php-oauth-oidc/security/policy"
     },
     "require": {
         "php": ">=8.4",
@@ -35,18 +35,18 @@
         "phpunit/phpunit": "^12.5 || ^13.5"
     },
     "suggest": {
-        "authwerk/jose-web-token": "Default JOSE backend based on web-token/jwt-library.",
+        "sritterkh/jose-web-token": "Default JOSE backend based on web-token/jwt-library.",
         "ext-openssl": "Required to import PEM-encoded keys and certificates (PemImporter)."
     },
     "minimum-stability": "stable",
     "autoload": {
         "psr-4": {
-            "Authwerk\\Jose\\": "src/"
+            "Sritterkh\\Jose\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Authwerk\\Jose\\Tests\\": "tests/"
+            "Sritterkh\\Jose\\Tests\\": "tests/"
         }
     },
     "config": {

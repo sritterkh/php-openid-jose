@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jws;
+namespace Sritterkh\Jose\Jws;
 
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
-use Authwerk\Jose\Exception\AlgorithmNotAllowedException;
-use Authwerk\Jose\Exception\JoseException;
-use Authwerk\Jose\Exception\KeyNotFoundException;
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Exception\SignatureVerificationFailedException;
-use Authwerk\Jose\Exception\UnsupportedAlgorithmException;
-use Authwerk\Jose\Exception\UnsupportedCriticalHeaderException;
-use Authwerk\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
+use Sritterkh\Jose\Exception\AlgorithmNotAllowedException;
+use Sritterkh\Jose\Exception\JoseException;
+use Sritterkh\Jose\Exception\KeyNotFoundException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\SignatureVerificationFailedException;
+use Sritterkh\Jose\Exception\UnsupportedAlgorithmException;
+use Sritterkh\Jose\Exception\UnsupportedCriticalHeaderException;
+use Sritterkh\Jose\Jwk\JwkSet;
 
 /**
  * Verifies JWS in compact serialization.

@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Jwk;
+namespace Sritterkh\Jose\Tests\Jwk;
 
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jwk\JwkSet;
-use Authwerk\Jose\Tests\Fixtures\TestKeys;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\Attributes\TestWith;
 use PHPUnit\Framework\TestCase;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Tests\Fixtures\TestKeys;
 
 #[CoversClass(JwkSet::class)]
 final class JwkSetTest extends TestCase

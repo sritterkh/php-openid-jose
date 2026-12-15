@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Jwk;
+namespace Sritterkh\Jose\Tests\Jwk;
 
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jwk\KeyType;
-use Authwerk\Jose\Serialization\Base64Url;
-use Authwerk\Jose\Tests\Fixtures\TestKeys;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jwk\KeyType;
+use Sritterkh\Jose\Serialization\Base64Url;
+use Sritterkh\Jose\Tests\Fixtures\TestKeys;
 
 #[CoversClass(Jwk::class)]
 #[CoversClass(KeyType::class)]

@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Algorithm;
+namespace Sritterkh\Jose\Algorithm;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Exception\UnsupportedAlgorithmException;
-use Authwerk\Jose\Jwk\KeyType;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\UnsupportedAlgorithmException;
+use Sritterkh\Jose\Jwk\KeyType;
 
 /**
- * JWS signature and MAC algorithms supported by Authwerk (RFC 7518 section 3, RFC 8037).
+ * JWS signature and MAC algorithms supported by this library (RFC 7518 section 3, RFC 8037).
  *
  * "none" is deliberately not part of this enum: unsecured JWS can never be produced or accepted.
  */

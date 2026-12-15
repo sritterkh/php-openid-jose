@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jwk;
+namespace Sritterkh\Jose\Jwk;
 
-use Authwerk\Jose\Algorithm\ContentEncryptionAlgorithm;
-use Authwerk\Jose\Algorithm\KeyEncryptionAlgorithm;
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
 use Closure;
+use Sritterkh\Jose\Algorithm\ContentEncryptionAlgorithm;
+use Sritterkh\Jose\Algorithm\KeyEncryptionAlgorithm;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
 
 /**
  * Selects the keys of a JWK Set that may be used for an operation with a given algorithm.

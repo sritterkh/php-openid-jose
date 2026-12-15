@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jwe;
+namespace Sritterkh\Jose\Jwe;
 
-use Authwerk\Jose\Algorithm\ContentEncryptionAlgorithm;
-use Authwerk\Jose\Algorithm\KeyEncryptionAlgorithm;
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jwk\JwkSet;
-use Authwerk\Jose\Jwk\KeySelector;
-use Authwerk\Jose\Serialization\Header;
+use Sritterkh\Jose\Algorithm\ContentEncryptionAlgorithm;
+use Sritterkh\Jose\Algorithm\KeyEncryptionAlgorithm;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Jwk\KeySelector;
+use Sritterkh\Jose\Serialization\Header;
 
 /**
  * Implements header handling and key checks for {@see JweEncrypter}; backends only provide the encryption.

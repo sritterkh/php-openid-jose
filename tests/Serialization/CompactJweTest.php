@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Serialization;
+namespace Sritterkh\Jose\Tests\Serialization;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Serialization\Base64Url;
-use Authwerk\Jose\Serialization\CompactJwe;
-use Authwerk\Jose\Serialization\Header;
-use Authwerk\Jose\Serialization\Json;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Serialization\Base64Url;
+use Sritterkh\Jose\Serialization\CompactJwe;
+use Sritterkh\Jose\Serialization\Header;
+use Sritterkh\Jose\Serialization\Json;
 
 #[CoversClass(CompactJwe::class)]
 #[CoversClass(Header::class)]

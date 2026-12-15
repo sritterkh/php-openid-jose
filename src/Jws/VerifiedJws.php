@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jws;
+namespace Sritterkh\Jose\Jws;
 
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Serialization\Json;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Serialization\Json;
 
 /**
  * A JWS whose signature has been verified.

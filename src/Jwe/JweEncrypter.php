@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jwe;
+namespace Sritterkh\Jose\Jwe;
 
-use Authwerk\Jose\Algorithm\ContentEncryptionAlgorithm;
-use Authwerk\Jose\Algorithm\KeyEncryptionAlgorithm;
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Exception\JoseException;
-use Authwerk\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Algorithm\ContentEncryptionAlgorithm;
+use Sritterkh\Jose\Algorithm\KeyEncryptionAlgorithm;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Exception\JoseException;
+use Sritterkh\Jose\Jwk\Jwk;
 
 /**
  * Creates JWE in compact serialization for a single recipient.

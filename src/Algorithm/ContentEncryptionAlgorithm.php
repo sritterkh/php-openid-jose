@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Algorithm;
+namespace Sritterkh\Jose\Algorithm;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Exception\UnsupportedAlgorithmException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\UnsupportedAlgorithmException;
 
 /**
  * JWE content encryption algorithms (RFC 7518 section 5).

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jwk;
+namespace Sritterkh\Jose\Jwk;
 
 /**
  * JSON Web Key types ("kty", RFC 7518 section 6.1 and RFC 8037).

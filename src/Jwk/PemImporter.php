@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jwk;
+namespace Sritterkh\Jose\Jwk;
 
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Serialization\Base64Url;
 use OpenSSLAsymmetricKey;
 use SensitiveParameter;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Serialization\Base64Url;
 
 /**
  * Converts PEM-encoded keys and X.509 certificates to JWKs (requires ext-openssl).

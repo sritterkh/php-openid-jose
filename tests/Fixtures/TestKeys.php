@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Fixtures;
+namespace Sritterkh\Jose\Tests\Fixtures;
 
 /**
  * Keys published in RFCs, so tests can be checked against the official examples.

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Fixtures;
+namespace Sritterkh\Jose\Tests\Fixtures;
 
-use Authwerk\Jose\Serialization\Base64Url;
-use Authwerk\Jose\Serialization\Json;
 use RuntimeException;
+use Sritterkh\Jose\Serialization\Base64Url;
+use Sritterkh\Jose\Serialization\Json;
 
 /**
  * Minimal implementation of "dir" + "A128GCM"/"A256GCM" (RFC 7516 section 5.1) for testing the JWE base classes.

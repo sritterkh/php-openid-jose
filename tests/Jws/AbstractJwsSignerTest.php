@@ -2,21 +2,21 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Jws;
+namespace Sritterkh\Jose\Tests\Jws;
 
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jwk\JwkSet;
-use Authwerk\Jose\Jws\AbstractJwsSigner;
-use Authwerk\Jose\Serialization\CompactJws;
-use Authwerk\Jose\Tests\Fixtures\HmacJwsSigner;
-use Authwerk\Jose\Tests\Fixtures\HmacJwsVerifier;
-use Authwerk\Jose\Tests\Fixtures\TestKeys;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Jws\AbstractJwsSigner;
+use Sritterkh\Jose\Serialization\CompactJws;
+use Sritterkh\Jose\Tests\Fixtures\HmacJwsSigner;
+use Sritterkh\Jose\Tests\Fixtures\HmacJwsVerifier;
+use Sritterkh\Jose\Tests\Fixtures\TestKeys;
 
 #[CoversClass(AbstractJwsSigner::class)]
 final class AbstractJwsSignerTest extends TestCase

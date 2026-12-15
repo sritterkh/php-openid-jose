@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jwe;
+namespace Sritterkh\Jose\Jwe;
 
-use Authwerk\Jose\Algorithm\ContentEncryptionAlgorithm;
-use Authwerk\Jose\Algorithm\KeyEncryptionAlgorithm;
-use Authwerk\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Algorithm\ContentEncryptionAlgorithm;
+use Sritterkh\Jose\Algorithm\KeyEncryptionAlgorithm;
+use Sritterkh\Jose\Jwk\Jwk;
 
 /**
  * The result of a successful JWE decryption.

@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose;
+namespace Sritterkh\Jose;
 
-use Authwerk\Jose\Jwe\JweDecrypter;
-use Authwerk\Jose\Jwe\JweEncrypter;
-use Authwerk\Jose\Jwk\KeyGenerator;
-use Authwerk\Jose\Jws\JwsSigner;
-use Authwerk\Jose\Jws\JwsVerifier;
+use Sritterkh\Jose\Jwe\JweDecrypter;
+use Sritterkh\Jose\Jwe\JweEncrypter;
+use Sritterkh\Jose\Jwk\KeyGenerator;
+use Sritterkh\Jose\Jws\JwsSigner;
+use Sritterkh\Jose\Jws\JwsVerifier;
 
 /**
  * Entry point to a JOSE backend. Higher layers depend on this interface only, never on a concrete backend.

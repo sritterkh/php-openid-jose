@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Fixtures;
+namespace Sritterkh\Jose\Tests\Fixtures;
 
-use Authwerk\Jose\Algorithm\ContentEncryptionAlgorithm;
-use Authwerk\Jose\Algorithm\KeyEncryptionAlgorithm;
-use Authwerk\Jose\Jwe\AbstractJweDecrypter;
-use Authwerk\Jose\Jwk\Jwk;
 use LogicException;
+use Sritterkh\Jose\Algorithm\ContentEncryptionAlgorithm;
+use Sritterkh\Jose\Algorithm\KeyEncryptionAlgorithm;
+use Sritterkh\Jose\Jwe\AbstractJweDecrypter;
+use Sritterkh\Jose\Jwk\Jwk;
 
 final class DirectAesGcmDecrypter extends AbstractJweDecrypter
 {

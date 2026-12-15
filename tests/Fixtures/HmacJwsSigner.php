@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Fixtures;
+namespace Sritterkh\Jose\Tests\Fixtures;
 
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jws\AbstractJwsSigner;
 use LogicException;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jws\AbstractJwsSigner;
 
 /**
  * Minimal backend for testing {@see AbstractJwsSigner} without a JOSE library. Supports HS* only.

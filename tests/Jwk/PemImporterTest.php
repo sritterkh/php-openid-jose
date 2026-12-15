@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Jwk;
+namespace Sritterkh\Jose\Tests\Jwk;
 
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Jwk\KeyType;
-use Authwerk\Jose\Jwk\PemImporter;
-use Authwerk\Jose\Serialization\Base64Url;
 use OpenSSLAsymmetricKey;
 use OpenSSLCertificateSigningRequest;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\Attributes\TestWith;
 use PHPUnit\Framework\TestCase;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Jwk\KeyType;
+use Sritterkh\Jose\Jwk\PemImporter;
+use Sritterkh\Jose\Serialization\Base64Url;
 
 #[CoversClass(PemImporter::class)]
 final class PemImporterTest extends TestCase
@@ -168,7 +168,7 @@ final class PemImporterTest extends TestCase
     private static function certificate(OpenSSLAsymmetricKey $key): string
     {
         $csrKey = $key; // passed by reference
-        $csr = openssl_csr_new(['commonName' => 'authwerk-test'], $csrKey, ['digest_alg' => 'sha256']);
+        $csr = openssl_csr_new(['commonName' => 'test-key'], $csrKey, ['digest_alg' => 'sha256']);
         self::assertInstanceOf(OpenSSLCertificateSigningRequest::class, $csr);
         $certificate = openssl_csr_sign($csr, null, $key, 1, ['digest_alg' => 'sha256']);
         self::assertNotFalse($certificate);

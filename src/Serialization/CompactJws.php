@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Serialization;
+namespace Sritterkh\Jose\Serialization;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
 
 /**
  * A parsed, NOT verified JWS in compact serialization (RFC 7515, section 7.1).
  *
  * Use this to inspect the header (e.g. "kid", "typ") before verification. Never trust the payload of an
- * instance of this class; obtain a {@see \Authwerk\Jose\Jws\VerifiedJws} from a verifier instead.
+ * instance of this class; obtain a {@see \Sritterkh\Jose\Jws\VerifiedJws} from a verifier instead.
  */
 final class CompactJws
 {

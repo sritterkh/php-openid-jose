@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Serialization;
+namespace Sritterkh\Jose\Serialization;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Exception\UnsupportedCriticalHeaderException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\UnsupportedCriticalHeaderException;
 
 /**
  * Validation rules for JOSE header parameters shared by JWS and JWE (RFC 7515 section 4.1, RFC 7516 section 4.1).

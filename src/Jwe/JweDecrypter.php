@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jwe;
+namespace Sritterkh\Jose\Jwe;
 
-use Authwerk\Jose\Algorithm\ContentEncryptionAlgorithm;
-use Authwerk\Jose\Algorithm\KeyEncryptionAlgorithm;
-use Authwerk\Jose\Exception\AlgorithmNotAllowedException;
-use Authwerk\Jose\Exception\DecryptionFailedException;
-use Authwerk\Jose\Exception\JoseException;
-use Authwerk\Jose\Exception\KeyNotFoundException;
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Exception\UnsupportedAlgorithmException;
-use Authwerk\Jose\Exception\UnsupportedCriticalHeaderException;
-use Authwerk\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Algorithm\ContentEncryptionAlgorithm;
+use Sritterkh\Jose\Algorithm\KeyEncryptionAlgorithm;
+use Sritterkh\Jose\Exception\AlgorithmNotAllowedException;
+use Sritterkh\Jose\Exception\DecryptionFailedException;
+use Sritterkh\Jose\Exception\JoseException;
+use Sritterkh\Jose\Exception\KeyNotFoundException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\UnsupportedAlgorithmException;
+use Sritterkh\Jose\Exception\UnsupportedCriticalHeaderException;
+use Sritterkh\Jose\Jwk\JwkSet;
 
 /**
  * Decrypts JWE in compact serialization.

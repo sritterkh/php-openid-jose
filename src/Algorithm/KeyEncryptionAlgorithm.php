@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Algorithm;
+namespace Sritterkh\Jose\Algorithm;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Exception\UnsupportedAlgorithmException;
-use Authwerk\Jose\Jwk\KeyType;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\UnsupportedAlgorithmException;
+use Sritterkh\Jose\Jwk\KeyType;
 
 /**
- * JWE key management algorithms supported by Authwerk (RFC 7518 section 4, RFC 8037).
+ * JWE key management algorithms supported by this library (RFC 7518 section 4, RFC 8037).
  *
  * Deliberately not supported: "RSA1_5" (padding oracle attacks) and "PBES2-*" (password-based, no use case in OAuth).
  */

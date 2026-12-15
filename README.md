@@ -1,27 +1,27 @@
-# authwerk/jose
+# sritterkh/jose
 
 **Backend-independent JOSE contracts for PHP: JWK, JWS and JWE interfaces, algorithm policies and secure key selection.**
 
-[![CI](https://github.com/authwerk/authwerk/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/authwerk/authwerk/actions/workflows/ci.yml)
-[![Coverage](https://codecov.io/gh/authwerk/authwerk/graph/badge.svg?flag=jose)](https://codecov.io/gh/authwerk/authwerk?flags[0]=jose)
-[![PHPStan](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](https://github.com/authwerk/authwerk/blob/main/phpstan.neon.dist)
-[![Packagist Version](https://img.shields.io/packagist/v/authwerk/jose.svg)](https://packagist.org/packages/authwerk/jose)
-[![Downloads](https://img.shields.io/packagist/dt/authwerk/jose.svg)](https://packagist.org/packages/authwerk/jose)
-[![PHP](https://img.shields.io/packagist/dependency-v/authwerk/jose/php.svg)](https://packagist.org/packages/authwerk/jose)
-[![License](https://img.shields.io/packagist/l/authwerk/jose.svg)](LICENSE)
+[![CI](https://github.com/sritterkh/php-oauth-oidc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sritterkh/php-oauth-oidc/actions/workflows/ci.yml)
+[![Coverage](https://codecov.io/gh/sritterkh/php-oauth-oidc/graph/badge.svg?flag=jose)](https://codecov.io/gh/sritterkh/php-oauth-oidc?flags[0]=jose)
+[![PHPStan](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](https://github.com/sritterkh/php-oauth-oidc/blob/main/phpstan.neon.dist)
+[![Packagist Version](https://img.shields.io/packagist/v/sritterkh/jose.svg)](https://packagist.org/packages/sritterkh/jose)
+[![Downloads](https://img.shields.io/packagist/dt/sritterkh/jose.svg)](https://packagist.org/packages/sritterkh/jose)
+[![PHP](https://img.shields.io/packagist/dependency-v/sritterkh/jose/php.svg)](https://packagist.org/packages/sritterkh/jose)
+[![License](https://img.shields.io/packagist/l/sritterkh/jose.svg)](LICENSE)
 
-Part of [Authwerk](https://github.com/authwerk/authwerk). This package defines *what* the OAuth and OpenID Connect
+Part of [php-oauth-oidc](https://github.com/sritterkh/php-oauth-oidc). This package defines *what* the OAuth and OpenID Connect
 layers need from JOSE and implements all security-relevant policy once — independent of the cryptographic backend.
-For a ready-to-use backend, install [`authwerk/jose-web-token`](https://github.com/authwerk/jose-web-token).
+For a ready-to-use backend, install [`sritterkh/jose-web-token`](https://github.com/sritterkh/php-jose-web-token).
 
 > [!NOTE]
-> This is a read-only split of the Authwerk monorepository. Please open issues and pull requests
-> [there](https://github.com/authwerk/authwerk).
+> This is a read-only split of the php-oauth-oidc monorepository. Please open issues and pull requests
+> [there](https://github.com/sritterkh/php-oauth-oidc).
 
 ## Installation
 
 ```bash
-composer require authwerk/jose authwerk/jose-web-token
+composer require sritterkh/jose sritterkh/jose-web-token
 ```
 
 ## Features
@@ -39,10 +39,10 @@ composer require authwerk/jose authwerk/jose-web-token
 ## Usage
 
 ```php
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
-use Authwerk\Jose\Exception\KeyNotFoundException;
-use Authwerk\Jose\Jwk\JwkSet;
-use Authwerk\Jose\WebToken\WebTokenJoseProvider;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
+use Sritterkh\Jose\Exception\KeyNotFoundException;
+use Sritterkh\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\WebToken\WebTokenJoseProvider;
 
 $jose = new WebTokenJoseProvider();
 
@@ -63,7 +63,7 @@ try {
 }
 ```
 
-All exceptions implement `Authwerk\Jose\Exception\JoseException`.
+All exceptions implement `Sritterkh\Jose\Exception\JoseException`.
 
 ## Writing a backend
 

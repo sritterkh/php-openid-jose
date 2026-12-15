@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Serialization;
+namespace Sritterkh\Jose\Tests\Serialization;
 
-use Authwerk\Jose\Exception\UnsupportedCriticalHeaderException;
-use Authwerk\Jose\Serialization\Header;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DoesNotPerformAssertions;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
+use Sritterkh\Jose\Exception\UnsupportedCriticalHeaderException;
+use Sritterkh\Jose\Serialization\Header;
 
 #[CoversClass(Header::class)]
 #[CoversClass(UnsupportedCriticalHeaderException::class)]

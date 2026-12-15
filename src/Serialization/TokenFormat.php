@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Serialization;
+namespace Sritterkh\Jose\Serialization;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
 
 /**
  * Distinguishes compact JWS from compact JWE, e.g. to detect encrypted (nested) ID tokens.

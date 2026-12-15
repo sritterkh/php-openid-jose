@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jws;
+namespace Sritterkh\Jose\Jws;
 
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
-use Authwerk\Jose\Exception\AlgorithmNotAllowedException;
-use Authwerk\Jose\Exception\KeyNotFoundException;
-use Authwerk\Jose\Exception\SignatureVerificationFailedException;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jwk\JwkSet;
-use Authwerk\Jose\Jwk\KeySelector;
-use Authwerk\Jose\Serialization\CompactJws;
-use Authwerk\Jose\Serialization\Header;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
+use Sritterkh\Jose\Exception\AlgorithmNotAllowedException;
+use Sritterkh\Jose\Exception\KeyNotFoundException;
+use Sritterkh\Jose\Exception\SignatureVerificationFailedException;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Jwk\KeySelector;
+use Sritterkh\Jose\Serialization\CompactJws;
+use Sritterkh\Jose\Serialization\Header;
 
 /**
  * Implements the security policy of {@see JwsVerifier}; backends only provide the signature check primitive.

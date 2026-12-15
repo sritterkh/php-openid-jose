@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Jws;
+namespace Sritterkh\Jose\Jws;
 
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
-use Authwerk\Jose\Exception\InvalidKeyException;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jwk\JwkSet;
-use Authwerk\Jose\Jwk\KeySelector;
-use Authwerk\Jose\Serialization\Base64Url;
-use Authwerk\Jose\Serialization\Header;
-use Authwerk\Jose\Serialization\Json;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
+use Sritterkh\Jose\Exception\InvalidKeyException;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Jwk\KeySelector;
+use Sritterkh\Jose\Serialization\Base64Url;
+use Sritterkh\Jose\Serialization\Header;
+use Sritterkh\Jose\Serialization\Json;
 
 /**
  * Implements header handling and key checks for {@see JwsSigner}; backends only provide the signature primitive.

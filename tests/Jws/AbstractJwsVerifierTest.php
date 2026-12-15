@@ -2,26 +2,26 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Tests\Jws;
+namespace Sritterkh\Jose\Tests\Jws;
 
-use Authwerk\Jose\Algorithm\SignatureAlgorithm;
-use Authwerk\Jose\Exception\AlgorithmNotAllowedException;
-use Authwerk\Jose\Exception\KeyNotFoundException;
-use Authwerk\Jose\Exception\MalformedTokenException;
-use Authwerk\Jose\Exception\SignatureVerificationFailedException;
-use Authwerk\Jose\Exception\UnsupportedAlgorithmException;
-use Authwerk\Jose\Exception\UnsupportedCriticalHeaderException;
-use Authwerk\Jose\Jwk\Jwk;
-use Authwerk\Jose\Jwk\JwkSet;
-use Authwerk\Jose\Jws\AbstractJwsVerifier;
-use Authwerk\Jose\Jws\VerifiedJws;
-use Authwerk\Jose\Serialization\Base64Url;
-use Authwerk\Jose\Tests\Fixtures\HmacJwsSigner;
-use Authwerk\Jose\Tests\Fixtures\HmacJwsVerifier;
-use Authwerk\Jose\Tests\Fixtures\TestKeys;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
+use Sritterkh\Jose\Algorithm\SignatureAlgorithm;
+use Sritterkh\Jose\Exception\AlgorithmNotAllowedException;
+use Sritterkh\Jose\Exception\KeyNotFoundException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
+use Sritterkh\Jose\Exception\SignatureVerificationFailedException;
+use Sritterkh\Jose\Exception\UnsupportedAlgorithmException;
+use Sritterkh\Jose\Exception\UnsupportedCriticalHeaderException;
+use Sritterkh\Jose\Jwk\Jwk;
+use Sritterkh\Jose\Jwk\JwkSet;
+use Sritterkh\Jose\Jws\AbstractJwsVerifier;
+use Sritterkh\Jose\Jws\VerifiedJws;
+use Sritterkh\Jose\Serialization\Base64Url;
+use Sritterkh\Jose\Tests\Fixtures\HmacJwsSigner;
+use Sritterkh\Jose\Tests\Fixtures\HmacJwsVerifier;
+use Sritterkh\Jose\Tests\Fixtures\TestKeys;
 
 #[CoversClass(AbstractJwsVerifier::class)]
 #[CoversClass(VerifiedJws::class)]

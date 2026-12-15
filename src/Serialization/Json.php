@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Authwerk\Jose\Serialization;
+namespace Sritterkh\Jose\Serialization;
 
-use Authwerk\Jose\Exception\MalformedTokenException;
 use JsonException;
+use Sritterkh\Jose\Exception\MalformedTokenException;
 use stdClass;
 
 /**
