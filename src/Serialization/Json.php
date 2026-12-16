@@ -10,6 +10,8 @@ use stdClass;
 
 /**
  * Strict JSON helpers for JOSE headers and payloads.
+ *
+ * @internal not covered by the backward compatibility promise; used by the sritterkh packages
  */
 final class Json
 {

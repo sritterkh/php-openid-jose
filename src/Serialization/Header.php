@@ -9,6 +9,8 @@ use Sritterkh\Jose\Exception\UnsupportedCriticalHeaderException;
 
 /**
  * Validation rules for JOSE header parameters shared by JWS and JWE (RFC 7515 section 4.1, RFC 7516 section 4.1).
+ *
+ * @internal not covered by the backward compatibility promise; used by the sritterkh packages
  */
 final class Header
 {
