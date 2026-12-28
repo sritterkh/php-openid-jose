@@ -2,21 +2,21 @@
 
 **Backend-independent JOSE contracts for PHP: JWK, JWS and JWE interfaces, algorithm policies and secure key selection.**
 
-[![CI](https://github.com/sritterkh/php-oauth-oidc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sritterkh/php-oauth-oidc/actions/workflows/ci.yml)
-[![Coverage](https://codecov.io/gh/sritterkh/php-oauth-oidc/graph/badge.svg?flag=jose)](https://codecov.io/gh/sritterkh/php-oauth-oidc?flags[0]=jose)
-[![PHPStan](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](https://github.com/sritterkh/php-oauth-oidc/blob/main/phpstan.neon.dist)
+[![CI](https://github.com/sritterkh/php-openid/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sritterkh/php-openid/actions/workflows/ci.yml)
+[![Coverage](https://codecov.io/gh/sritterkh/php-openid/graph/badge.svg?flag=jose)](https://codecov.io/gh/sritterkh/php-openid?flags[0]=jose)
+[![PHPStan](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](https://github.com/sritterkh/php-openid/blob/main/phpstan.neon.dist)
 [![Packagist Version](https://img.shields.io/packagist/v/sritterkh/jose.svg)](https://packagist.org/packages/sritterkh/jose)
 [![Downloads](https://img.shields.io/packagist/dt/sritterkh/jose.svg)](https://packagist.org/packages/sritterkh/jose)
 [![PHP](https://img.shields.io/packagist/dependency-v/sritterkh/jose/php.svg)](https://packagist.org/packages/sritterkh/jose)
 [![License](https://img.shields.io/packagist/l/sritterkh/jose.svg)](LICENSE)
 
-Part of [php-oauth-oidc](https://github.com/sritterkh/php-oauth-oidc). This package defines *what* the OAuth and OpenID Connect
+Part of [php-openid](https://github.com/sritterkh/php-openid). This package defines *what* the OAuth and OpenID Connect
 layers need from JOSE and implements all security-relevant policy once — independent of the cryptographic backend.
-For a ready-to-use backend, install [`sritterkh/jose-web-token`](https://github.com/sritterkh/php-jose-web-token).
+For a ready-to-use backend, install [`sritterkh/jose-web-token`](https://github.com/sritterkh/php-openid-jose-web-token).
 
 > [!NOTE]
-> This is a read-only split of the php-oauth-oidc monorepository. Please open issues and pull requests
-> [there](https://github.com/sritterkh/php-oauth-oidc).
+> This is a read-only split of the php-openid monorepository. Please open issues and pull requests
+> [there](https://github.com/sritterkh/php-openid).
 
 ## Installation
 
