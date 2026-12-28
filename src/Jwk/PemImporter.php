@@ -43,7 +43,8 @@ final class PemImporter
         $hasPublicKey = preg_match('/-----BEGIN (?:RSA )?PUBLIC KEY-----/', $pem) === 1;
 
         if ($hasPrivateKey) {
-            $key = openssl_pkey_get_private($pem, $passphrase);
+            // Never null: without a passphrase, OpenSSL asks for one on the terminal and blocks the process.
+            $key = openssl_pkey_get_private($pem, $passphrase ?? '');
             if ($key === false) {
                 throw new InvalidKeyException('The private key could not be read (wrong passphrase or unsupported format).');
             }
