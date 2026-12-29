@@ -1,6 +1,7 @@
 # sritterkh/jose
 
-**Backend-independent JOSE contracts for PHP: JWK, JWS and JWE interfaces, algorithm policies and secure key selection.**
+JOSE contracts for PHP, independent of the crypto backend: JWK, JWS and JWE interfaces, algorithm policies and key
+selection.
 
 [![CI](https://github.com/sritterkh/php-openid/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sritterkh/php-openid/actions/workflows/ci.yml)
 [![Coverage](https://codecov.io/gh/sritterkh/php-openid/graph/badge.svg?flag=jose)](https://codecov.io/gh/sritterkh/php-openid?flags[0]=jose)
@@ -10,8 +11,9 @@
 [![PHP](https://img.shields.io/packagist/dependency-v/sritterkh/jose/php.svg)](https://packagist.org/packages/sritterkh/jose)
 [![License](https://img.shields.io/packagist/l/sritterkh/jose.svg)](LICENSE)
 
-Part of [php-openid](https://github.com/sritterkh/php-openid). This package defines *what* the OAuth and OpenID Connect
-layers need from JOSE and implements all security-relevant policy once — independent of the cryptographic backend.
+Part of [php-openid](https://github.com/sritterkh/php-openid). This package defines what the OAuth and OpenID Connect
+layers need from JOSE and implements the security policy in one place, so it doesn't depend on the cryptographic
+backend.
 For a ready-to-use backend, install [`sritterkh/jose-web-token`](https://github.com/sritterkh/php-openid-jose-web-token).
 
 > [!NOTE]
@@ -28,9 +30,9 @@ composer require sritterkh/jose sritterkh/jose-web-token
 
 - Immutable, validated `Jwk` and `JwkSet` value objects (RFC 7517) with RFC 7638 thumbprints, public key extraction
   and redacted debug output
-- Algorithm enums for signatures, key management and content encryption (RFC 7518, RFC 8037) — `none`, `RSA1_5` and
-  `PBES2` are deliberately not representable
-- `KeySelector`: picks only keys whose type, curve, size, `use`, `alg` and `key_ops` permit the operation, which rules
+- Algorithm enums for signatures, key management and content encryption (RFC 7518, RFC 8037). `none`, `RSA1_5` and
+  `PBES2` can't be expressed on purpose.
+- `KeySelector` only picks keys whose type, curve, size, `use`, `alg` and `key_ops` permit the operation, which rules
   out algorithm confusion attacks by construction
 - Base classes for signers, verifiers, encrypters and decrypters that enforce the policy (allow-listed algorithms,
   `crit` handling, no compression, key selection); backends implement only the cryptographic primitive
@@ -68,8 +70,8 @@ All exceptions implement `Sritterkh\Jose\Exception\JoseException`.
 ## Writing a backend
 
 Extend `AbstractJwsSigner`, `AbstractJwsVerifier`, `AbstractJweEncrypter` and `AbstractJweDecrypter` and implement the
-single abstract method of each; expose them through a `JoseProvider`. The base classes are `final` in their public
-methods, so a backend cannot weaken the security policy.
+single abstract method of each, then expose them through a `JoseProvider`. The public methods of the base classes are
+`final`, so a backend can't weaken the security policy.
 
 ## License
 
